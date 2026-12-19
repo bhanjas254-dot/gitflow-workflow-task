@@ -1,0 +1,5 @@
+Hotfix Version: 0.2
+
+Issue: Critical production bug
+Status: Fixed
+Fix: Production issue resolved.
