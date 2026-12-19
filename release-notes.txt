@@ -1,0 +1,5 @@
+Release Version: 1.0
+
+Feature: Login
+Status: Ready for release
+Bug Fixes: Minor bug fixes completed.
